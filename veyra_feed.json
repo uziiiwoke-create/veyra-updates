@@ -2,7 +2,9 @@
   "data": {
     "app": "veyra",
     "issued": "2026-12-17",
-    "revoked": []
+    "revoked": [
+      9
+    ]
   },
-  "sig": "3iRdQqZ9MnRPiWngrMzc+oM8Ar6EDBzxBOZc8Z+bODn+eslogjHUavvHi07GuapfaXBd2x580LfKFoy7vBE2CA=="
+  "sig": "xeQpLNLveJBvTQk/nhmWUMD2eIwBdcLrN8rYAhjgUuE/R2PDrMUvQrtd6fT38TRtUHP5x7WvK/kHA9KAsKAVDw=="
 }
