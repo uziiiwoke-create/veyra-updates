@@ -3,10 +3,16 @@
     "app": "veyra",
     "issued": "2026-12-23",
     "revoked": [
+      3,
       4,
+      5,
+      8,
       9,
+      10,
+      12,
+      13,
       18
     ]
   },
-  "sig": "v0um1/jfmvYxNGx8JzRGg++5FvCcI+oa9meQhKYd/YcYmp6cjtIfSTbKozPgVou24RUh1BDg9b2PmTjc4tmqDQ=="
+  "sig": "bGJiaTAHDYiO789VHHCF9aaWMDpFzhopYD3hTJtc3XSefz4MMHDPj/p912KL0z1efHYoI9n2eywbS96GHJs5DA=="
 }
