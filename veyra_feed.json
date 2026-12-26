@@ -1,7 +1,7 @@
 {
   "data": {
     "app": "veyra",
-    "issued": "2026-12-23",
+    "issued": "2026-12-25",
     "revoked": [
       3,
       4,
@@ -12,7 +12,12 @@
       12,
       13,
       18
-    ]
+    ],
+    "latest": "1.5.1",
+    "download": "https://github.com/uziiiwoke-create/veyra-updates/releases/download/v1.5.1/Veyra.1.5.1.zip",
+    "notes": "Reads cooldowns in snow and on white backgrounds. Timers lock in once read and can't jump around. The timer overlay no longer gets stuck at 0.0.",
+    "sha256": "64b300b944a689d0f964ced25d96e2ffbdaad416db8c0976ba368e5b40b19c98",
+    "size": 34335369
   },
-  "sig": "bGJiaTAHDYiO789VHHCF9aaWMDpFzhopYD3hTJtc3XSefz4MMHDPj/p912KL0z1efHYoI9n2eywbS96GHJs5DA=="
+  "sig": "GeqcCTdnxgrXklYiwM6/Rzg7Z/or2Ed82MSb7gmy82cj8VviJi9/7CCMocM86X74of9wIgURDt3veeZjZmAADg=="
 }
